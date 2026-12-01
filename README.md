@@ -29,6 +29,7 @@ class PiyushSharma(Engineer):
 Robots are a loop: sense, perceive, plan, act. I like working on every step of it, including the silicon underneath.
 
 <p align="center"><img src="assets/loop.svg" width="100%" alt="Sense, perceive, plan, act feedback loop"/></p>
+
 ## `> ls projects/`
 
 Six builds, each with a result you can check.
